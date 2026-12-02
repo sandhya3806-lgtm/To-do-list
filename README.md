@@ -67,3 +67,8 @@ Developed as an academic/personal project to practice frontend web development.
 ## 8. License
 
 This project is created for educational purposes.
+## Latest Update
+
+This project was updated using Google Antigravity.
+
+Git commands were practised to understand version control.
